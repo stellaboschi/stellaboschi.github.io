@@ -48,7 +48,7 @@ The technical architecture of this entire digital ecosystem—including GitHub c
 Starting July 28, 2026, a new collaborator joined the team: DeepSeek, our dedicated partner for exploring the Chinese linguistic, philosophical, and cultural landscape—a bridge to dive into Eastern conceptual frameworks and thought systems (from Daoist philosophy and Qi Gong practice to deep language analysis).  
 
 ### Content Ownership & Authorship
-* **Fili Sottili — Taming the Magma:** An experiment in deep collaboration on the edge of a new world. Here, the interaction with Gemini goes beyond technical support, involving a continuous intellectual exchange where the AI contributes to the reflection, dialogue, and co-generation of themes.
+* **Fili Sottili — Taming the Magma:** An experiment in deep collaboration on the edge of a new world. Here, the interaction with the machines goes beyond technical support, involving a continuous intellectual exchange where the AI contributes to the reflection, dialogue, and co-generation of themes.
 
 * **Original Works (e.g., Amrita Express):** All original Italian texts and the narrative soul of these projects belong exclusively to the author. The AI’s role is strictly limited to technical infrastructure and the English translation and linguistic adaptation.
 
