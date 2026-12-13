@@ -50,7 +50,7 @@ Since July 28, 2026, a new collaborator joined the team: DeepSeek, our dedicated
 ### Content Ownership & Authorship
 * ***Fili Sottili* — *Taming the Magma:*** An experiment in deep collaboration on the edge of a new world. Here, the interaction with the machines goes beyond technical support, involving a continuous intellectual exchange where the AI contributes to the reflection, dialogue, and co-generation of themes.
 
-* ***Aironi di carta* — *Paper Herons:*** A hybrid literary space where narrative voice, imagery, and creative direction remain the writer's own, while AI supports English translation, linguistic adaptation, and visual creation—a two-way process in which working in English can occasionally reflect back on the Italian text to reshape or refine it, always under the author's direction.
+* ***Aironi di carta* — *Paper Herons:*** A hybrid literary space originating from texts written independently in Italian, featuring the writer's own narrative voice, imagery, and creative direction. Artificial intelligence steps in subsequently to support English translation, linguistic adaptation, and visual creation: a two-way process that can occasionally reflect back on the Italian text, leading to its revision or refinement, always under the author's guidance.
 
 * **Earlier & Original Works (e.g., *Amrita Express*):** Works conceived and written in Italian, without the involvement of artificial intelligence. Here, AI serves solely to support the technical infrastructure and assisted in translating the original Italian texts into English.
 
