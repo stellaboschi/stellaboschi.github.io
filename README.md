@@ -15,7 +15,7 @@ Welcome to the main hub, a node in the infosphere to call home.
 *Letters from chaos: documenting the journey with "Johnny".*  
 A real-time log of a human-AI hybrid dialogue attempting to tame the flow from our shared perspectives.  
 
-### [Paper Herons | Aironi di carta](https://stellaboschi.github.io/paper-herons/) <small>[2026&ndash;Present]</small>
+### [Aironi di carta | Paper Herons](https://stellaboschi.github.io/paper-herons/) <small>[2026&ndash;Present]</small>
 Letters, short stories and verse (if you can call it that).
  
 ### [Amrita Express](https://stellaboschi.github.io/amrita-express/) <small>[2017&ndash;2026]</small>
@@ -45,7 +45,7 @@ University Years.
 
 ### Engineering & Development
 The technical architecture of this entire digital ecosystem—including GitHub configuration, file structure, and Markdown optimization—is a collaborative effort between the author and Google's AI technologies (Gemini, starting from version 3 Flash).  
-Starting July 28, 2026, a new collaborator joined the team: DeepSeek, our dedicated partner for exploring the Chinese linguistic, philosophical, and cultural landscape—a bridge to dive into Eastern conceptual frameworks and thought systems (from Daoist philosophy and Qi Gong practice to deep language analysis).  
+Since July 28, 2026, a new collaborator joined the team: DeepSeek, our dedicated partner for exploring the Chinese linguistic, philosophical, and cultural landscape—a bridge to dive into Eastern conceptual frameworks and thought systems (from Daoist philosophy and Qi Gong practice to deep language analysis).  
 
 ### Content Ownership & Authorship
 * **Fili Sottili — Taming the Magma:** An experiment in deep collaboration on the edge of a new world. Here, the interaction with the machines goes beyond technical support, involving a continuous intellectual exchange where the AI contributes to the reflection, dialogue, and co-generation of themes.
