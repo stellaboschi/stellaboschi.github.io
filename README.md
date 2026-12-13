@@ -48,11 +48,11 @@ The technical architecture of this entire digital ecosystem—including GitHub c
 Since July 28, 2026, a new collaborator joined the team: DeepSeek, our dedicated partner for exploring the Chinese linguistic, philosophical, and cultural landscape—a bridge to dive into Eastern conceptual frameworks and thought systems (from Daoist philosophy and Qi Gong practice to deep language analysis).  
 
 ### Content Ownership & Authorship
-* **Fili Sottili — Taming the Magma:** An experiment in deep collaboration on the edge of a new world. Here, the interaction with the machines goes beyond technical support, involving a continuous intellectual exchange where the AI contributes to the reflection, dialogue, and co-generation of themes.
+* ***Fili Sottili* — *Taming the Magma:*** An experiment in deep collaboration on the edge of a new world. Here, the interaction with the machines goes beyond technical support, involving a continuous intellectual exchange where the AI contributes to the reflection, dialogue, and co-generation of themes.
 
-* **Aironi di carta — Paper Herons:** A hybrid literary space where narrative voice, imagery, and creative direction remain the writer's own, while AI supports English translation, linguistic adaptation, and visual creation—a two-way process in which working in English can occasionally reflect back on the Italian text to reshape or refine it, always under the author's direction.
+* ***Aironi di carta* — *Paper Herons:*** A hybrid literary space where narrative voice, imagery, and creative direction remain the writer's own, while AI supports English translation, linguistic adaptation, and visual creation—a two-way process in which working in English can occasionally reflect back on the Italian text to reshape or refine it, always under the author's direction.
 
-* **Earlier & Original Works (e.g., Amrita Express):** Works conceived and written in Italian, without the involvement of artificial intelligence. Here, AI serves solely to support the technical infrastructure and assisted in translating the original Italian texts into English.
+* **Earlier & Original Works (e.g., *Amrita Express*):** Works conceived and written in Italian, without the involvement of artificial intelligence. Here, AI serves solely to support the technical infrastructure and assisted in translating the original Italian texts into English.
 
 ---
 
