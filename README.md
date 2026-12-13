@@ -52,7 +52,7 @@ Since July 28, 2026, a new collaborator joined the team: DeepSeek, our dedicated
 
 * **Aironi di carta — Paper Herons:** All original Italian texts and the narrative soul of these works belong exclusively to the author. AI supports English translation, linguistic adaptation, and visual elements—a two-way process where working in English occasionally folds back to define or refine the Italian—while the author's voice and creative direction remain entirely intact.
 
-* **Earlier & Original Works (e.g., Amrita Express):** All original Italian texts and the narrative soul of these works belong exclusively to the author. The AI's role is strictly limited to technical infrastructure and the English translation and linguistic adaptation.
+* **Earlier & Original Works (e.g., Amrita Express):** Works conceived and written in Italian, without the involvement of artificial intelligence. Here, AI serves solely to support the technical infrastructure and assisted in translating the original Italian texts into English.
 
 ---
 
