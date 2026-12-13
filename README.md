@@ -50,9 +50,9 @@ Since July 28, 2026, a new collaborator joined the team: DeepSeek, our dedicated
 ### Content Ownership & Authorship
 * **Fili Sottili — Taming the Magma:** An experiment in deep collaboration on the edge of a new world. Here, the interaction with the machines goes beyond technical support, involving a continuous intellectual exchange where the AI contributes to the reflection, dialogue, and co-generation of themes.
 
-* **Paper Herons — Aironi di carta:** All original texts and the narrative soul of these works belong exclusively to the author. AI supports English translation, linguistic adaptation, and visual elements—a two-way process where working in English occasionally folds back to define or refine the Italian—while the author's voice and creative direction remain entirely intact.
+* **Aironi di carta — Paper Herons:** All original Italian texts and the narrative soul of these works belong exclusively to the author. AI supports English translation, linguistic adaptation, and visual elements—a two-way process where working in English occasionally folds back to define or refine the Italian—while the author's voice and creative direction remain entirely intact.
 
-* **Earlier & Original Works (e.g., Amrita Express):** All original Italian texts and the narrative soul of these projects belong exclusively to the author. The AI's role is strictly limited to technical infrastructure and the English translation and linguistic adaptation.
+* **Earlier & Original Works (e.g., Amrita Express):** All original Italian texts and the narrative soul of these works belong exclusively to the author. The AI's role is strictly limited to technical infrastructure and the English translation and linguistic adaptation.
 
 ---
 
