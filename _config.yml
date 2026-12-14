@@ -2,3 +2,6 @@ title: ""
 description: "Main hub and digital laboratory hosting the creative worlds and research of Stella Boschi. Writing to live."
 baseurl: "" 
 url: "https://stellaboschi.io"
+
+plugins:
+  - jekyll-sitemap
