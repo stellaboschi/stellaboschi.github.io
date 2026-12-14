@@ -55,9 +55,6 @@ Since July 28, 2026, a new collaborator joined the team: DeepSeek, our dedicated
 * **Earlier & Original Works (e.g., *Amrita Express*):** Works conceived and written in Italian, without the involvement of artificial intelligence. Here, AI serves solely to support the technical infrastructure and assisted in translating the original Italian texts into English.
   
 ### Digital Preservation
-Special thanks to the **Internet Archive** and its **Wayback Machine**, whose open infrastructure makes it possible to preserve snapshots of this space over time—keeping a living, layered record of how this fluid project evolves.
-
-### Digital Preservation
 Special thanks to the [**Internet Archive**](https://archive.org/) and its [**Wayback Machine**](https://web.archive.org/web/*/https://stellaboschi.io/), whose open infrastructure makes it possible to preserve snapshots of this space over time—keeping a living, layered record of how this fluid project evolves.
   
 ---
